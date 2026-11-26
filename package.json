@@ -1,0 +1,52 @@
+{
+  "name": "@coresyt/commit",
+  "version": "0.1.0",
+  "exports": {},
+  "bin": {
+    "cc": "./dist/core-commit.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "test": "jest"
+  },
+  "keywords": [
+    "git"
+  ],
+  "author": "coresyt <corejsyt2011@gmail.com>",
+  "license": "Apache-2.0",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.23.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.23.0",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.10",
+    "@types/prompts": "2.4.9",
+    "eslint": "10.15.0",
+    "eslint-config-prettier": "10.1.8",
+    "globals": "17.14.0",
+    "jest": "30.5.2",
+    "jiti": "2.7.0",
+    "prettier": "3.10.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "8.74.0"
+  },
+  "dependencies": {
+    "commander": "15.1.0",
+    "ora": "10.0.0",
+    "picocolors": "1.1.1",
+    "prompts": "2.4.2"
+  }
+}
