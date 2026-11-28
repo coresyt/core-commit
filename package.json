@@ -3,8 +3,14 @@
   "version": "0.1.0",
   "exports": {},
   "bin": {
-    "cc": "./dist/core-commit.js"
+    "cc": "./dist/index.js"
   },
+  "files": [
+    "dist/",
+    "LICENSE",
+    "package.json",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc",
     "lint": "eslint .",
@@ -32,6 +38,7 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
+    "@types/js-yaml": "4.0.9",
     "@types/node": "26.6.10",
     "@types/prompts": "2.4.9",
     "eslint": "10.15.0",
@@ -45,8 +52,11 @@
   },
   "dependencies": {
     "commander": "15.1.0",
+    "js-yaml": "5.5.0",
     "ora": "10.0.0",
     "picocolors": "1.1.1",
-    "prompts": "2.4.2"
+    "prompts": "2.4.2",
+    "simple-git": "4.1.0",
+    "toml": "5.0.1"
   }
 }
